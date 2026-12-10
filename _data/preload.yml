@@ -1,4 +1,10 @@
 images:
+- added: '2026-12-10 11:27:18.375694'
+  iiif: true
+  thumbnail: https://luna.manchester.ac.uk/luna/servlet/iiif/Manchester~26~26~6396~272092/full/!1024,1024/0/default.jpg
+  title: The Empyreum
+  url: https://luna.manchester.ac.uk/luna/servlet/iiif/m/Manchester~26~26~6396~272092/manifest
+  user: johndmccrory
 - added: '2026-11-18 11:50:44.256166'
   iiif: true
   thumbnail: ''
